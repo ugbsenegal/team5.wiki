@@ -6,3 +6,6 @@ NB: les modifications ne peuvent être faite que par les membres de la ladite co
 
 Nom des membres du groupe:
 Balla Moussa Diarra
+Baba Saidou Dieme
+Dabakh lo
+Omar kane
