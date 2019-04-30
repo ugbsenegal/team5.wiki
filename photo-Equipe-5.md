@@ -1,1 +1,1 @@
-![Oumar Mamadou Kane](https://github.com/ugbsenegal/team5/blob/master/IMG-20190429-WA0094.jpg)![Image Team5  Abdoul Aziz Lo](https://github.com/ugbsenegal/team5/blob/master/IMG-20190429-WA0093.jpg)
+![Balla Moussa Diarra](https://github.com/ugbsenegal/team5/blob/master/IMG-20190429-WA0096.jpg)![Oumar Mamadou Kane](https://github.com/ugbsenegal/team5/blob/master/IMG-20190429-WA0094.jpg)![Image Team5  Abdoul Aziz Lo](https://github.com/ugbsenegal/team5/blob/master/IMG-20190429-WA0093.jpg)
