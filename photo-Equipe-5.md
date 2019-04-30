@@ -1,1 +1,1 @@
-![Baba Saidou DIEME](https://github.com/ugbsenegal/team5/blob/master/IMG_20181122_100237997.jpg)
+![Baba Saidou DIEME](https://github.com/ugbsenegal/team5/blob/master/IMG_20181122_100237997.jpg)![Abdou Aziz Lo](https://github.com/ugbsenegal/team5/blob/master/IMG-20190429-WA0093.jpg)
